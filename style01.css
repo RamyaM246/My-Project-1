@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f8f8f8;
+    color: #333;
+  }
+  
+  .container {
+    width: 80%;
+    margin: 60px auto;
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .section-title span {
+    color: #d94d6a;
+  }
+  
+  .section-subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+  
+  .classes-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 40px;
+  }
+  
+  .classes-list {
+    width: 40%;
+    text-align: left;
+  }
+  
+  .classes-list ul {
+    list-style: none;
+  }
+  
+  .classes-list li {
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 16px;
+  }
+  
+  .classes-list i {
+    color: #d94d6a;
+    margin-right: 10px;
+  }
+  
+  .classes-list a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+  }
+  
+  .classes-list a:hover {
+    color: #d94d6a;
+  }
+  
+  .view-all {
+    background-color: #d94d6a;
+    border: none;
+    color: #fff;
+    padding: 12px 30px;
+    margin-top: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .view-all:hover {
+    background-color: #c7435e;
+  }
+  
+  .class-details {
+    width: 55%;
+    text-align: left;
+  }
+  
+  .class-details img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+  
+  .class-details h3 {
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  .class-details p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .view-schedule {
+    background-color: #d94d6a;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .view-schedule:hover {
+    background-color: #c7435e;
+  }
+  
+  
+  

@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f8f8f8;
+    color: #333;
+  }
+  
+  .container {
+    width: 80%;
+    margin: 60px auto;
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .section-title span {
+    color: #d94d6a;
+  }
+  
+  .section-subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+  
+  .trainers {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    flex-wrap: wrap;
+  }
+  
+  .trainer-card {
+    background: #fff;
+    width: 30%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s;
+  }
+  
+  .trainer-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .trainer-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+  
+  .trainer-info {
+    padding: 20px;
+  }
+  
+  .trainer-role {
+    font-size: 13px;
+    color: #d94d6a;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  
+  .trainer-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .trainer-desc {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+  
+  .social-links a {
+    font-family: "Font Awesome 5 Free";
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    margin-right: 12px;
+    transition: 0.3s;
+  }
+  
+  .social-links a:hover {
+    color: #d94d6a;
+  }
+  
+  @media (max-width: 768px) {
+    .trainer-card {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  }
+  
+  
+  

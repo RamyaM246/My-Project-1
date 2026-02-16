@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Right Side Background with Form</title>
+  <style>
+    body, html {
+      margin: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    .content {
+      flex: 1;
+      background-color: #f0f0f0;
+      padding: 40px;
+    }
+
+    .right-side {
+      flex: 1;
+      background-image: url('https://media.istockphoto.com/id/1849342295/photo/happy-athletic-couple-exercising-with-hand-weights-in-lunge-position-in-a-gym.jpg?s=612x612&w=0&k=20&c=uOM8_F2uFQPqvlAHXFwpc2TvqSDl8v9oZ5buN3eQvqo='); /* Replace with your image URL */
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: right center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .contact-box {
+      background-color: rgba(255, 255, 255, 0.9); /* slightly transparent box */
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 80%;
+      max-width: 400px;
+    }
+
+    .contact-box h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .contact-box input,
+    .contact-box textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .contact-box button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007BFF;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .contact-box button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+    </div>
+    <div class="right-side">
+      <div class="contact-box">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea rows="4" placeholder="Message" required></textarea>
+        <button>Send Message</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
